@@ -1,0 +1,1274 @@
+
+* {
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fb;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: "Syne", sans-serif;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+/* Default H1 size */
+h1 {
+    font-size: 35px;
+}
+
+/* You can adjust these if needed */
+h2 {
+    font-size: 28px;
+}
+h3 {
+    font-size: 22px;
+}
+
+/* Body text */
+body, p, span, li, a, button {
+    font-family: "Poppins", sans-serif;
+}
+a {
+  color: var(--primary);
+}
+
+
+.btn-primary {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    padding: 100px 0;
+    background: #f4f8fc; 
+}
+
+/* Headline */
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.2;
+}
+
+.hero-title .highlight {
+    color: #3f7dc0;  /* BRAND COLOR */
+}
+
+/* Subheadline */
+.hero-subtitle {
+    font-size: 1.15rem;
+    color: #444;
+    margin-top: 15px;
+}
+
+/* Trust Indicators */
+.trust-box h4 {
+    color: #3f7dc0;  /* BRAND COLOR */
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.trust-box p {
+    font-size: 0.9rem;
+    color: #444;
+    margin: 0;
+}
+
+/* CTA Button */
+.main-cta {
+    background-color: #3f7dc0;  /* BRAND COLOR */
+    border: none;
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+}
+
+.main-cta:hover {
+    background-color: #2f68a3; /* darker shade */
+}
+
+/* Secondary Links */
+.secondary-links .link {
+    color: #3f7dc0;  /* BRAND COLOR */
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.secondary-links .link:hover {
+    text-decoration: underline;
+}
+
+
+
+
+/* ================= CONCERNS SECTION ================= */
+
+.concerns-section {
+    background: linear-gradient(135deg, #f9f7ff 0%, #ffffff 100%);
+}
+
+.section-title {
+    font-size: 34px;
+    font-weight: 700;
+    color: #2d2753;
+}
+
+.concerns-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+/* floating circles */
+.concern-circle {
+    width: 160px;
+    height: 160px;
+    background: #3f7dc033;
+    border-radius: 50%;
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+/* floating effect */
+.concern-circle:hover {
+    transform: translateY(-12px) scale(1.05);
+   
+}
+
+/* icon */
+.concern-circle img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.concern-circle p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #332d58;
+}
+
+/* subtle glow ring */
+.concern-circle::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: radial-gradient(rgba(150, 130, 255, 0.15), transparent);
+    z-index: -1;
+    transition: 0.3s ease;
+}
+
+.concern-circle:hover::after {
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+
+/* ================= THERAPISTS SECTION ================= */
+
+.therapist-section {
+    background: #e7f0fa; /* soft brand tint */
+    padding: 80px 0;
+}
+
+.therapist-section .section-title {
+    font-size: 35px;
+    font-family: "Syne", sans-serif;
+    font-weight: 600;
+}
+
+.therapist-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(6px);
+    border-radius: 16px;
+    padding: 25px 20px;
+    text-align: center;
+    border: 1px solid rgba(63, 125, 192, 0.25);
+   min-height: 396px;
+   display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+
+
+.profile-pic img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #3f7dc0;
+    margin-bottom: 15px;
+}
+
+.t-name {
+    font-family: "Syne", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.t-role {
+    font-size: 14px;
+    font-weight: 500;
+    color: #3f7dc0; /* brand highlight */
+    margin-bottom: 10px;
+}
+
+.t-meta p {
+    font-size: 14px;
+    margin: 3px 0;
+    color: #444;
+}
+
+.btn-therapist {
+    background: #3f7dc0;
+    color: #fff;
+    padding: 10px 18px;
+    margin-top: 12px;
+    border-radius: 8px;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.btn-therapist:hover {
+    background: #2f68a3;
+}
+
+/* ================= DISCOUNT BANNER ================= */
+
+.discount-banner {
+    background: linear-gradient(135deg, #3f7dc0 0%, #1f3e60 100%);
+    padding: 90px 0;
+    color: white;
+}
+
+.discount-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border-radius: 18px;
+    padding: 40px 30px;
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.discount-title {
+    font-family: "Syne", sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.discount-title .highlight {
+    color: #ffe07a; /* soft premium highlight color */
+}
+
+.discount-points {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 25px 0;
+    text-align: left;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.discount-points li {
+    font-size: 16px;
+    padding: 8px 0;
+    padding-left: 28px;
+    position: relative;
+}
+
+.discount-points li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #ffe07a;
+    font-weight: 600;
+}
+
+.btn-discount {
+    background: #ffe07a;
+    color: #1a1a1a;
+    font-size: 17px;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-discount:hover {
+    background: #ffcf3a;
+    color: #000;
+}
+/* ================= WORDS OF HOPE SECTION ================= */
+
+.hope-section {
+    background: #f6f9fc;
+    padding: 80px 0;
+}
+
+.hope-section .section-title {
+    font-size: 35px;
+    font-family: "Syne", sans-serif;
+    font-weight: 600;
+}
+
+/* CARD DESIGN */
+.hope-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 25px 25px 30px;
+    position: relative;
+    box-shadow: 0px 12px 40px rgba(0,0,0,0.08);
+    overflow: hidden;
+    border: 1px solid #dce6f2;
+    transition: 0.3s ease;
+}
+
+.hope-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 18px 50px rgba(0,0,0,0.12);
+}
+
+/* Subtle paper texture overlay */
+.paper-texture {
+    position: absolute;
+    inset: 0;
+    background-image: url('textures/paper.png'); /* Add a soft paper texture image */
+    background-size: cover;
+    opacity: 0.18;
+    pointer-events: none;
+}
+
+/* Message text */
+.hope-message {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.65;
+    position: relative;
+    z-index: 2;
+    white-space: pre-line;
+}
+
+/* Author line */
+.hope-author {
+    font-family: "Syne", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 18px;
+    color: #3f7dc0; /* BRAND COLOR */
+    text-align: right;
+    position: relative;
+    z-index: 2;
+}
+
+/* Add slight handwritten underline */
+.hope-author::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -5px;
+    width: 60px;
+    height: 2px;
+    background: #3f7dc0;
+    border-radius: 5px;
+}
+
+/* ================= VOICES SECTION ================= */
+
+.voices-section {
+    padding: 80px 0;
+    background: #f0f6fb;
+}
+
+.voices-section .section-title {
+    font-family: "Syne", sans-serif;
+    font-size: 35px;
+    font-weight: 600;
+}
+
+/* Swiper spacing */
+.voicesSwiper {
+    width: 100%;
+    padding-bottom: 50px;
+}
+
+/* Testimonial card */
+.voice-card {
+       background: #fff;
+    border-radius: 12px 12px 90px 12px;
+    padding: 35px 30px;
+    text-align: center;
+    max-width: 650px;
+    margin: auto;
+    /* box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.08); */
+    position: relative;
+    animation: fadeUp 0.7s 
+ease;
+
+}
+
+/* Animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Testimonial photo */
+.voice-img {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    
+}
+
+/* Testimonial text */
+.voice-text {
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* Author line */
+.voice-author {
+    font-family: "Syne", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #3f7dc0;
+}
+
+/* CTA Button */
+.voice-cta {
+    display: inline-block;
+    background: #3f7dc0;
+    color: #fff;
+    padding: 14px 35px;
+    border-radius: 10px;
+    font-family: "Syne", sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.voice-cta:hover {
+    background: #336ba5;
+    transform: translateY(-3px);
+}
+
+
+
+/* ================= COMMUNITY TRUST BANNER ================= */
+
+.trust-banner {
+    padding: 70px 0;
+    background: linear-gradient(135deg, #3f7dc0 0%, #27598c 100%);
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+.trust-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.trust-title {
+    font-family: "Syne", sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.services___section {
+    padding: 50px 0px 65px 0px;
+}
+
+.services___section .img_box {
+    position: relative;
+    border-radius: 10px;
+    margin-top: 12px;
+    cursor: pointer;
+    overflow: hidden;
+}
+.services___section .img_box img {
+    width: 100%;
+    height: 250px;
+    position: relative;
+    object-fit: cover;
+}
+.services___section .img_box::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.432);
+    content: "";
+    z-index: 11;
+}
+.services___section .img_box .txt__view {
+    position: absolute;
+    padding: 0px 10px;
+    z-index: 111;
+    transition: 0.4s ease;
+    top: 88%;
+}
+.services___section .img_box:hover .txt__view {
+    top: 30%;
+}
+.services___section .img_box .txt__view h6 {
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    width: 100%;
+    font-family: "Syne", sans-serif;
+}
+.services___section .img_box .txt__view p {
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.trust-title span {
+    color: #ffe07a; /* Premium highlight */
+}
+
+.trust-btn {
+    display: inline-block;
+    background: #ffe07a;
+    color: #1a1a1a;
+    font-family: "Syne", sans-serif;
+    font-size: 18px;
+    padding: 14px 34px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.trust-btn:hover {
+    background: #ffcf3a;
+    transform: translateY(-4px);
+}
+
+/* ================= BENEFITS SECTION ================= */
+
+.benefits-section {
+    padding: 80px 0;
+    background: #f8fafc;
+}
+
+.benefits-title {
+    font-family: "Syne", sans-serif;
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.benefits-wrapper {
+    max-width: 900px;
+    margin: auto;
+    position: relative;
+    padding-left: 25px;
+}
+
+.benefits-wrapper::before {
+    content: "";
+    position: absolute;
+    left: 15px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #3f7dc0;
+    border-radius: 10px;
+}
+
+.benefit-item {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 45px;
+    position: relative;
+}
+
+.benefit-item::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background: #3f7dc0;
+    border-radius: 50%;
+    position: absolute;
+    left: -2px;
+    top: 5px;
+}
+
+.benefit-icon img {
+    width: 55px;
+    height: 55px;
+    filter: invert(25%) sepia(80%) saturate(2000%) hue-rotate(185deg) brightness(90%);
+}
+
+.benefit-content h3 {
+    font-family: "Syne", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.benefit-content ul {
+    padding-left: 18px;
+}
+
+.benefit-content ul li {
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 5px;
+}
+
+
+
+/* Fade-in animation */
+.fade-in {
+    opacity: 1;
+    transform: translateY(30px);
+    transition: 0.7s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ================= HOW IT WORKS ================= */
+
+
+/* Connecting Line Between Steps */
+.step-line {
+    width: 3px;
+    height: 50px;
+    background: #3f7dc0;
+    margin: 0 auto;
+    border-radius: 50px;
+}
+
+/* Platform Note */
+.platform-note {
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    opacity: 0.8;
+}
+
+/* App Buttons */
+.app-buttons .app-badge {
+    width: 160px;
+    margin: 8px;
+}
+
+
+
+/* Animation */
+.step-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.7s ease;
+}
+
+.step-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ================= SERVICES OFFERED ================= */
+
+.services-section {
+    padding: 90px 0;
+    background: #f8fafc;
+}
+
+.services-title {
+    font-family: "Syne", sans-serif;
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.services-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.service-panel {
+    background: white;
+    border-radius: 22px;
+    padding: 35px 30px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+    border-left: 6px solid #3f7dc0;
+    transition: 0.3s ease;
+}
+
+.service-panel:hover {
+    transform: translateY(-6px);
+}
+
+.panel-title {
+    font-family: "Syne", sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #3f7dc0;
+}
+
+.service-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.service-list li {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.service-list li img {
+    width: 28px;
+    height: 28px;
+    opacity: 0.9;
+}
+
+
+
+/* ==== Slide-in Animations ==== */
+
+.slide-left, .slide-right {
+    opacity: 0;
+    transition: 0.9s ease;
+}
+
+.slide-left {
+    transform: translateX(-60px);
+}
+
+.slide-right {
+    transform: translateX(60px);
+}
+
+.slide-left.visible, .slide-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .services-split {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ================= EXPERTS SECTION ================= */
+
+.experts-section {
+    padding: 90px 0;
+    background: #ffffff;
+}
+
+.experts-title {
+    font-family: "Syne", sans-serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #1b1b1b;
+}
+
+.experts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.expert-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 22px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(63, 125, 192, 0.2);
+    transition: 0.35s ease;
+    transform: translateY(40px);
+    opacity: 0;
+}
+
+.expert-card:hover {
+    box-shadow: 0 18px 40px rgba(63, 125, 192, 0.25);
+    transform: translateY(-5px);
+}
+
+.expert-img {
+    width: 90px;
+    margin-bottom: 20px;
+}
+
+.expert-name {
+    font-family: "Syne", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.expert-role {
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    color: #3f7dc0;
+    margin-bottom: 20px;
+}
+
+.expert-details {
+    font-family: "Poppins", sans-serif;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.expert-details li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #444;
+}
+
+/* Fade-up animation */
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: 0.8s ease;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .experts-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ================= FAQ SECTION ================= */
+
+.faq-section {
+    padding: 90px 0;
+    background: #f7faff;
+}
+
+.faq-title {
+    font-family: "Syne", sans-serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: #ffffff;
+    border: 1px solid rgba(63, 125, 192, 0.25);
+    border-radius: 20px;
+    margin-bottom: 18px;
+    padding: 20px 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.faq-item.open {
+    border-color: #3f7dc0;
+    box-shadow: 0 10px 30px rgba(63, 125, 192, 0.18);
+}
+
+.faq-question {
+    font-family: "Syne", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-icon {
+    font-size: 24px;
+    color: #3f7dc0;
+    transition: 0.3s ease;
+}
+
+.faq-item.open .faq-icon {
+    transform: rotate(45deg);
+}
+
+.faq-answer {
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    color: #444;
+    margin-top: 12px;
+    line-height: 1.6;
+    display: none;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .faq-title {
+        font-size: 30px;
+    }
+    .faq-question {
+        font-size: 18px;
+    }
+}
+
+
+/* ================= FINAL CTA SECTION ================= */
+.final-cta-section {
+    padding: 100px 0;
+    background: linear-gradient(
+        135deg, 
+        #3f7dc0 0%, 
+        #6da8e6 100%
+    );
+    color: #fff;
+}
+
+.final-cta-box {
+    background: #ffffff;
+    color: #1a1a1a;
+    text-align: center;
+    padding: 60px 40px;
+    border-radius: 28px;
+    max-width: 900px;
+    margin: 0 auto;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+}
+
+.final-cta-title {
+    font-family: "Syne", sans-serif;
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.final-cta-title span {
+    color: #3f7dc0;
+}
+
+.final-cta-subtext {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    margin-top: 10px;
+    color: #444;
+}
+
+.cta-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-buttons .btn {
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+/* Primary CTA */
+.main-cta {
+    background: #3f7dc0;
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 6px 20px rgba(63, 125, 192, 0.35);
+}
+.main-cta:hover {
+    background: #356ca9;
+}
+
+/* WhatsApp CTA */
+.whatsapp-cta {
+    background: #25d366;
+    color: #fff;
+}
+.whatsapp-cta:hover {
+    background: #1eb957;
+}
+
+/* Call CTA */
+.call-cta {
+    background: #222;
+    color: #fff;
+}
+.call-cta:hover {
+    background: #000;
+}
+
+/* Quick Contact Form */
+.quick-input {
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    font-family: "Poppins", sans-serif;
+}
+
+.form-submit-btn {
+    background: #3f7dc0;
+    color: #fff;
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 12px;
+}
+.form-submit-btn:hover {
+    background: #2e6aa7;
+}
+
+/* Reassurance text */
+.reassurance-text {
+    margin-top: 35px;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    color: #555;
+}
+
+.reassurance-text span {
+    font-weight: 600;
+    color: #3f7dc0;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .final-cta-title {
+        font-size: 28px;
+    }
+}
+
+
+
+.howitworks-section { background:#f5f8ff; padding:100px 0; }
+.how-title { font-family:"Syne", sans-serif; font-size:40px; font-weight:600;  margin-bottom:60px; }
+
+.steps-wrapper { display:flex; justify-content:space-between; position:relative; flex-wrap:wrap; }
+
+.step-item { position:relative; flex:1; min-width:250px; margin:0 15px; text-align:center; opacity:0; transform:translateY(50px); transition:all 0.8s ease; }
+.step-item.visible { opacity:1; transform:translateY(0); }
+
+.step-icon { width:90px; height:90px; background:linear-gradient(135deg,#3f7dc0,#6fa0e8); border-radius:50%; margin:0 auto; display:flex; align-items:center; justify-content:center; box-shadow:0 10px 25px rgba(0,0,0,0.1); }
+.step-icon img { width:45px; height:45px; }
+
+.step-card { background:#fff; padding:25px; margin-top:20px; border-radius:20px; box-shadow:0 15px 35px rgba(0,0,0,0.1); }
+.step-card h3 { font-family:"Syne", sans-serif; font-size:22px; color:#3f7dc0; margin-bottom:10px; }
+.step-card p { font-family:"Poppins", sans-serif; font-size:16px; color:#555; line-height:1.6; }
+
+.steps-wrapper::before { content:""; position:absolute; top:50%; left:5%; right:5%; height:6px; background:#d2e0f6; border-radius:3px; z-index:0; }
+
+.platform-note { font-family:"Poppins", sans-serif; color:#555; font-size:14px; margin-top:50px; }
+.app-buttons .app-badge { width:140px; margin:0 10px; margin-top:10px; }
+
+@media(max-width:1024px){ .steps-wrapper::before{top:50%;} }
+@media(max-width:768px){
+    .steps-wrapper { flex-direction:column; }
+    .steps-wrapper::before{ display:none; }
+    .step-item{ margin-bottom:40px; }
+}
+
+
+
+
+.benefits__section .bx___box {
+    background-color: #4183c4;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 25px 0px;
+    border-radius: 5px;
+    align-items: center;
+    flex-direction: column;
+}
+.benefits__section .bx___box img {
+    width: 60px;
+}
+.benefits__section .bx___box span {
+    color: white;
+    font-family: "Syne", sans-serif;
+    font-size: 18px;
+}
+
+.how-it-works {
+    background-color: #f9fafb;
+    padding: 60px 20px;
+    text-align: center;
+}
+.how-it-works .download__app {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+.how-it-works .download__app img {
+    width: 150px;
+    border-radius: 5px;
+}
+.how-it-works .how-title {
+    font-size: 28px;
+    font-family: "Syne", sans-serif;
+    font-weight: 600;
+    margin-bottom: 28px;
+    color: #2d2d2d;
+}
+
+.steps-wrapper {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.step-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px 20px;
+    flex: 1 1 280px;
+    max-width: 300px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+}
+
+.step-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #4183c4;
+}
+
+.step-card h3 {
+    font-size: 20px;
+    color: #1f2937;
+    margin-bottom: 10px;
+    font-family: "Syne", sans-serif;
+    font-weight: 600;
+}
+
+.step-card p {
+    font-size: 16px;
+    color: #4b5563;
+    margin-bottom: 15px;
+    font-family: "Syne", sans-serif;
+}
+
+.app-badges img {
+    height: 40px;
+    margin: 5px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.app-badges img:hover {
+    transform: scale(1.05);
+}
+.benefits__section{
+    padding: 80px 0;
+}
+
+
+
+.header__section {
+    background-color: rgba(243, 243, 243, 0.479);
+    padding: 20px 0;
+    border-bottom: 1px solid #4183c42c;
+}
+.header__section .nav__section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header__section .nav__section img {
+    width: 200px;
+}
+.header__section .nav__section a {
+    font-family: "Syne", sans-serif;
+}
+.header__section .nav__section a button {
+    background-color: #4183c4;
+    color: white;
+    border: 1px solid #4183c4;
+    transition: 0.3s ease-in;
+    font-family: "Syne", sans-serif;
+    padding: 10px 25px;
+    border-radius: 5px;
+}
+.header__section .nav__section a button:hover {
+    background-color: white;
+    color: #4183c4;
+}
